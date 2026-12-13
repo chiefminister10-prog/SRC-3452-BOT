@@ -1,0 +1,4 @@
+# Generate a fresh token with @BotFather. Never commit or paste it into source code.
+BOT_TOKEN=replace_with_new_botfather_token
+# Optional: your numeric Telegram user ID, used to restrict /status.
+OWNER_ID=0
